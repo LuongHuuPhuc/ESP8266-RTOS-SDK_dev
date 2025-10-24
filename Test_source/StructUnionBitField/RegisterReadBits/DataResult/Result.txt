@@ -1,0 +1,52 @@
+========== REGISTER READ/WRITE DEMO ==========
+========= REGISTER STATUS =========
+All (hex): 0x0000ABCD
+Enable: 1
+Mode: 6
+Value: 0xBC
+Interrupt: 0
+Error: 1
+Debug: 0x2
+===================================
+[SET BIT] Bit 0: 1, New all: 0x0000ABCD
+[SET BIT] Bit 4: 1, New all: 0x0000ABDD
+[SET BIT] Bit 8: 0, New all: 0x0000AADD
+========= REGISTER STATUS =========
+All (hex): 0x0000AADD
+Enable: 1
+Mode: 6
+Value: 0xAD
+Interrupt: 0
+Error: 1
+Debug: 0x2
+===================================
+[WRITE BITS FIELD VER1] -> all=0x000255A7
+========= REGISTER STATUS =========
+All (hex): 0x000255A7
+Enable: 1
+Mode: 3
+Value: 0x5A
+Interrupt: 1
+Error: 0
+Debug: 0x9
+===================================
+[WRITE REG] -> all=0xCAFEBABE
+========= REGISTER STATUS =========
+All (hex): 0xCAFEBABE
+Enable: 0
+Mode: 7
+Value: 0xAB
+Interrupt: 1
+Error: 1
+Debug: 0xA
+===================================
+
+===== REG_CTRL BIT LAYOUT TEST =====
+Field enable     -> all = 0x00000001
+Field mode       -> all = 0x00000002
+Field value      -> all = 0x00000010
+Field interrupt  -> all = 0x00001000
+Field error      -> all = 0x00002000
+Field debug      -> all = 0x00004000
+Field reversed2  -> all = 0x00040000
+=====================================

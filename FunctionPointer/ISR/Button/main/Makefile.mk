@@ -1,0 +1,1 @@
+COMPONENT_SRCS= app_main.c
